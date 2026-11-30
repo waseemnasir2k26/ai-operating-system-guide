@@ -10,7 +10,7 @@ Written for someone starting from zero. Every file you need is written out in fu
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 ## Read it
 
